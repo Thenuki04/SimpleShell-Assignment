@@ -145,7 +145,7 @@ int pause_shell(char **args)
 
 int display_help(char **args)
 {
-    system("more manual/readme.txt");
+    system("more ../manual/readme.txt");
     return 0;
 }
 
