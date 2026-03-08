@@ -18,7 +18,7 @@
     to use the same functions and constants.
 */
 
-#define SIMPLESHELL_H
+#ifndef SIMPLESHELL_H
 #define SIMPLESHELL_H
 
 
