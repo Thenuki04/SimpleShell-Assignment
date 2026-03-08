@@ -1,5 +1,4 @@
 /*
-
 - SimpleShell - Stage 1
 - Author: Thenuki Munasinghe
 - Student ID: A19998
