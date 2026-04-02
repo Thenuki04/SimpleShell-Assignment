@@ -50,6 +50,7 @@ int change_directory(char **args)
         return 1;
     }
 
+
     /*
     -> Update PWD after successful directory change
     */
