@@ -1,8 +1,8 @@
-# CSC1021 Operating Systems: customshell
+ Operating Systems: customshell
 
 ## Introduction
 
-This is the starter repository for the _CSC1021 Operating Systems_ project entitled `customshell` and which you must complete individually. https://loop.dcu.ie/mod/assign/view.php?id=2869985
+This is the starter repository for the  Operating Systems_ project entitled `customshell` and which you must complete individually.
 
 ## What you need to do
 
@@ -15,4 +15,4 @@ You should follow the instructions below:
 5. For Stage3, you should only add a file named video.txt containing the link to your video submission. This folder should only contain this single file.
 
 ## Other notes
-There are supporting exercises to help you with the project.  You will find them all under  [Lab04/05 on the Loop CSC1021 Site](https://loop.dcu.ie/mod/book/view.php?id=2862651). 
+There are supporting exercises to help you with the project.
