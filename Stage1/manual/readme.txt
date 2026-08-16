@@ -1,10 +1,8 @@
 -> SimpleShell User Manual - Stage 1
 
 -> Name: Thenuki Munasinghe
--> Student Number: A19998
--> Module: CSC1021 Operating Systems
--> I acknowledge DCU's Academic Integrity Policy and confirm
-    this work is my own.
+
+
 
 -> INTERNAL COMMANDS:
 
