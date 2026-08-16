@@ -1,18 +1,27 @@
- Operating Systems: customshell
+# SimpleShell
 
-## Introduction
+A C-based Unix shell developed across three stages, gradually building from basic shell functionality to a more complete command-line shell.
 
-This is the starter repository for the  Operating Systems_ project entitled `customshell` and which you must complete individually.
+## About
 
-## What you need to do
+This project was developed to gain practical experience with C programming and Unix system concepts. Throughout the different stages, I worked on areas such as command execution, processes, system calls and shell functionality.
 
-You should follow the instructions below:
+Each stage builds on the previous one, showing the development of the project from the initial implementation to the final version.
 
-1. fork (do not clone) this repository.  Once you have forked it, make your own repository private add me (Graham Healy - @healygr) as "maintainer". You must do both of these steps before adding any deliverables. Maintainer: Manage -> Members -> Invite members -> search for and select @healygr -> set Select Maximum role to maintainer -> click Invite; Private: Settings -> General -> Visibility, project features, permissions -> Project visibility = private.
-2. There are 3 folders (Stage1, Stage2, and Stage3), and within Stage1 and Stage2 there are `src`, `manual`, `bin` directories.
-3. Add your files relating to the manual/help command to the `manual` directory.
-4. Your `makefile` should build the binary and place it in the `bin` directory.
-5. For Stage3, you should only add a file named video.txt containing the link to your video submission. This folder should only contain this single file.
+## Project Structure
 
-## Other notes
-There are supporting exercises to help you with the project.
+- **Stage1** – Initial shell implementation
+- **Stage2** – Additional shell functionality
+- **Stage3** – Final version of the project
+
+## Technologies
+
+- C
+- Unix/Linux
+- GCC
+- Git
+- GitHub
+
+## Final Version
+
+The completed version of the shell can be found in the **Stage3** folder.
