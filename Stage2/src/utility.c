@@ -1,10 +1,6 @@
 /*
 - SimpleShell - utility - Stage 2
-- Author: Thenuki Munasinghe
-- Student ID: A19998
-- Module: CSC1021 Operating Systems
-- I acknowledge DCU's Academic Integrity Policy and confirm
-    this work is my own.
+
 - Utility functions for SimpleShell
 */
 
